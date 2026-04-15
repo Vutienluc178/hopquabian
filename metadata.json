@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Vòng Quay Học Tập Tích Cực V1",
+  "description": "Ứng dụng vòng quay ngẫu nhiên chọn học sinh và câu hỏi, tích hợp Google Sheets, phần thưởng và hình phạt dành cho giáo viên.",
+  "requestFramePermissions": []
+}
